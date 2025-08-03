@@ -112,7 +112,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           );
                         },
                         child: const Text(
-                          "Don't have an account? Sign Up 💖",
+                          "Don't have an account? Sign Up ",
                           style: TextStyle(color: Colors.pink),
                         ),
                       ),

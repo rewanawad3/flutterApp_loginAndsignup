@@ -16,7 +16,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
   void _createAccount() {
     if (_formKey.currentState!.validate()) {
       ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Account created successfully! 🎉')),
+        const SnackBar(content: Text('Account created successfully! ')),
       );
       Navigator.pop(context);
     }
@@ -35,7 +35,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
                 const Icon(Icons.star, size: 100, color: Colors.pink),
                 const SizedBox(height: 20),
                 const Text(
-                  'Create Account 🌸',
+                  'Create Account',
                   style: TextStyle(
                     fontSize: 28,
                     fontWeight: FontWeight.bold,
@@ -106,7 +106,7 @@ class _SignUpScreenState extends State<SignUpScreen> {
                           Navigator.pop(context);
                         },
                         child: const Text(
-                          "Already have an account? Login 💫",
+                          "Already have an account? Login",
                           style: TextStyle(color: Colors.pink),
                         ),
                       ),
